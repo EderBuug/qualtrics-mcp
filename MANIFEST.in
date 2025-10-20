@@ -1,0 +1,32 @@
+# Include documentation
+include README.md
+include LICENSE
+include CHANGELOG.md
+
+# Include example configuration
+include env.example
+
+# Include all markdown files in docs directory (if exists)
+recursive-include docs *.md
+
+# Exclude unnecessary files
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .DS_Store
+global-exclude *.swp
+global-exclude *.swo
+
+# Exclude test files from distribution
+prune tests
+exclude test_servidor.bat
+exclude test_servidor.sh
+exclude ejecutar_servidor.bat
+
+# Exclude development files
+exclude .gitignore
+exclude .python-version
+exclude server_full_fixed.txt
+exclude REVISION_PRE_PUBLICACION.md
+exclude GUIA_ARCHIVOS_PROYECTO.md
+exclude ESTRUCTURA_MIGRADA.md
+

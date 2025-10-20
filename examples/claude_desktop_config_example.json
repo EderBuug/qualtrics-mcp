@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "qualtrics": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:/Gentera/MCP/qualtrics",
+        "run",
+        "python",
+        "main.py"
+      ],
+      "env": {
+        "QUALTRICS_API_TOKEN": "REEMPLAZA_CON_TU_TOKEN",
+        "QUALTRICS_DATA_CENTER": "ca1"
+      }
+    }
+  }
+}
